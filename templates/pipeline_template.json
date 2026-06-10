@@ -1,0 +1,4 @@
+{
+  "stages": ["New Lead", "Qualified", "Discovery Call", "Proposal Sent", "Negotiation", "Contract Sent", "Won", "Lost", "Onboarding", "Active Client", "Upsell Opportunity", "Renewal"],
+  "lead_fields": ["company", "contact_person", "country", "industry", "email", "phone", "website", "lead_source", "service_interest", "budget", "timeline", "lead_score", "priority", "stage", "follow_up_date", "next_action"]
+}

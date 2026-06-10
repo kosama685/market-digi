@@ -1,0 +1,5 @@
+{
+  "task": "Generate short video or reel script",
+  "fields": ["hook", "scene_1", "scene_2", "scene_3", "voiceover", "onscreen_text", "CTA", "duration_seconds"],
+  "rules": ["20-35 seconds", "first 3 seconds must contain the hook", "clear CTA", "no unsupported claims"]
+}

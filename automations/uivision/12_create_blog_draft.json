@@ -1,0 +1,42 @@
+{
+  "Name": "12_create_blog_draft",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "open",
+      "Target": "${CMS_NEW_POST_URL}",
+      "Value": "",
+      "Description": "Open CMS new post page."
+    },
+    {
+      "Command": "pause",
+      "Target": "3000",
+      "Value": "",
+      "Description": "Wait."
+    },
+    {
+      "Command": "type",
+      "Target": "xpath=//input[contains(@name,'title') or contains(@placeholder,'Title')]",
+      "Value": "${BLOG_TITLE}",
+      "Description": "PLACEHOLDER title."
+    },
+    {
+      "Command": "type",
+      "Target": "xpath=//textarea|//div[@contenteditable='true']",
+      "Value": "${BLOG_BODY}",
+      "Description": "PLACEHOLDER body."
+    },
+    {
+      "Command": "click",
+      "Target": "xpath=//*[contains(text(),'Save draft') or contains(text(),'Draft')]",
+      "Value": "",
+      "Description": "Save draft only."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "blog_draft_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof."
+    }
+  ]
+}

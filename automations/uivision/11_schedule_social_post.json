@@ -1,0 +1,54 @@
+{
+  "Name": "11_schedule_social_post",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "comment",
+      "Target": "Use platform native scheduler where available. Do not publish without approved status.",
+      "Value": "",
+      "Description": ""
+    },
+    {
+      "Command": "if_v2",
+      "Target": "${APPROVAL_STATUS} != Approved",
+      "Value": "",
+      "Description": "Stop if not approved."
+    },
+    {
+      "Command": "throwError",
+      "Target": "Post not approved in ERP",
+      "Value": "",
+      "Description": "Approval gate."
+    },
+    {
+      "Command": "endif",
+      "Target": "",
+      "Value": "",
+      "Description": ""
+    },
+    {
+      "Command": "click",
+      "Target": "xpath=//*[contains(text(),'Schedule') or @aria-label='Schedule']",
+      "Value": "",
+      "Description": "PLACEHOLDER schedule button."
+    },
+    {
+      "Command": "type",
+      "Target": "xpath=//input[contains(@placeholder,'date') or @type='date']",
+      "Value": "${SCHEDULE_DATE}",
+      "Description": "PLACEHOLDER date."
+    },
+    {
+      "Command": "type",
+      "Target": "xpath=//input[contains(@placeholder,'time') or @type='time']",
+      "Value": "${SCHEDULE_TIME}",
+      "Description": "PLACEHOLDER time."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "social_scheduled_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof."
+    }
+  ]
+}

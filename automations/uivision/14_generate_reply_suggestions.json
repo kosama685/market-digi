@@ -1,0 +1,24 @@
+{
+  "Name": "14_generate_reply_suggestions",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "comment",
+      "Target": "Copy message into ERP/AI, generate reply suggestion, and require approval before sending.",
+      "Value": "",
+      "Description": ""
+    },
+    {
+      "Command": "open",
+      "Target": "${ERP_REPLY_QUEUE_URL}",
+      "Value": "",
+      "Description": "Open local/live Streamlit approval queue."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "reply_queue_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof."
+    }
+  ]
+}

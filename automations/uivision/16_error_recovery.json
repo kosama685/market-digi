@@ -1,0 +1,42 @@
+{
+  "Name": "16_error_recovery",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "comment",
+      "Target": "Recovery macro: capture screenshot, refresh, stop safely.",
+      "Value": "",
+      "Description": ""
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "automation_error_${!NOW}.png",
+      "Value": "",
+      "Description": "Error proof."
+    },
+    {
+      "Command": "pause",
+      "Target": "2000",
+      "Value": "",
+      "Description": ""
+    },
+    {
+      "Command": "refresh",
+      "Target": "",
+      "Value": "",
+      "Description": "Reload page."
+    },
+    {
+      "Command": "pause",
+      "Target": "3000",
+      "Value": "",
+      "Description": ""
+    },
+    {
+      "Command": "throwError",
+      "Target": "Automation paused for manual review",
+      "Value": "",
+      "Description": "Fail safe."
+    }
+  ]
+}

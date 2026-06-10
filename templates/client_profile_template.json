@@ -1,0 +1,22 @@
+{
+  "id": "client_example",
+  "name": "Client Name",
+  "website": "https://example.com",
+  "country": "Saudi Arabia",
+  "city": "Riyadh",
+  "industry": "Hospitality / Web Development / Local Services",
+  "target_audience": "Describe buyer persona and decision makers",
+  "languages": "Arabic, English",
+  "monthly_budget": "SAR / USD / GBP / EUR amount",
+  "services": ["SEO", "Local SEO", "AEO/GEO", "Social Media", "Paid Ads", "Content Marketing"],
+  "brand_tone": "professional, helpful, culturally aware",
+  "platforms": ["Instagram", "LinkedIn", "TikTok", "Google Business Profile"],
+  "seo_goals": "Main SEO goals",
+  "social_goals": "Main social media goals",
+  "lead_goals": "Main lead generation goals",
+  "competitors": ["competitor1.com", "competitor2.com"],
+  "approved_keywords": ["keyword 1", "keyword 2"],
+  "negative_keywords": ["free", "jobs"],
+  "created_at": "YYYY-MM-DDTHH:MM:SS",
+  "updated_at": "YYYY-MM-DDTHH:MM:SS"
+}

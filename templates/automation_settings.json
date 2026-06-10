@@ -1,0 +1,13 @@
+{
+  "safe_mode": true,
+  "approval_required_for_publishing": true,
+  "approval_required_for_replies": true,
+  "approval_required_for_ad_spend": true,
+  "browser_automation": {
+    "method": "UI.Vision or local Selenium",
+    "password_storage": "Do not store passwords in macros or code",
+    "session_method": "Use logged-in browser profiles",
+    "retry_limit": 1,
+    "screenshot_proof": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "Name": "10_create_social_draft",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "comment",
+      "Target": "This creates a draft only. Human approval remains required before publishing.",
+      "Value": "",
+      "Description": ""
+    },
+    {
+      "Command": "click",
+      "Target": "xpath=//*[contains(text(),'Create') or contains(text(),'Post')]",
+      "Value": "",
+      "Description": "PLACEHOLDER create post button."
+    },
+    {
+      "Command": "pause",
+      "Target": "1500",
+      "Value": "",
+      "Description": "Wait composer."
+    },
+    {
+      "Command": "type",
+      "Target": "xpath=//textarea|//div[@contenteditable='true']",
+      "Value": "${APPROVED_CAPTION}\n\n${HASHTAGS}",
+      "Description": "PLACEHOLDER composer."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "social_draft_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof before publishing."
+    }
+  ]
+}

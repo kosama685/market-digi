@@ -1,0 +1,14 @@
+{
+  "report_date": "YYYY-MM-DD",
+  "kpis": {
+    "active_clients": 0,
+    "today_posts": 0,
+    "pending_approvals": 0,
+    "new_leads_today": 0,
+    "followups_due": 0,
+    "open_tasks_due": 0,
+    "active_campaigns": 0,
+    "automation_errors": 0
+  },
+  "sections": ["posts_today", "new_leads_today", "followups_due", "tasks_due", "campaigns_active", "errors", "recommendations"]
+}

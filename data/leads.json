@@ -1,0 +1,24 @@
+[
+  {
+    "id": "lead_sample_001",
+    "company": "Sample Riyadh Hotel Group",
+    "contact_person": "Marketing Manager",
+    "country": "Saudi Arabia",
+    "industry": "Hospitality",
+    "email": "",
+    "phone": "",
+    "website": "",
+    "lead_source": "LinkedIn",
+    "service_interest": "SEO, Social Media, Paid Ads",
+    "budget": "SAR 5000 monthly",
+    "timeline": "This month",
+    "next_action": "Send discovery questions and book call",
+    "follow_up_date": "2026-06-10",
+    "notes": "Sample lead. Replace with real data.",
+    "stage": "New Lead",
+    "lead_score": 80,
+    "priority": "Hot",
+    "created_at": "2026-06-10T00:00:00",
+    "updated_at": "2026-06-10T00:00:00"
+  }
+]

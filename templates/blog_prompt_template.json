@@ -1,0 +1,5 @@
+{
+  "task": "Generate SEO blog plan and blog draft",
+  "fields": ["title", "primary_keyword", "search_intent", "meta_title", "meta_description", "outline", "FAQ", "schema", "CTA"],
+  "rules": ["No fake citations", "Use client tone", "Write for human readers and search engines"]
+}

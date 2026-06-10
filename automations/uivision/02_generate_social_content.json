@@ -1,0 +1,42 @@
+{
+  "Name": "02_generate_social_content",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "comment",
+      "Target": "Paste prompt from ERP approval queue into AI prompt box.",
+      "Value": "",
+      "Description": "Replace selectors via record mode."
+    },
+    {
+      "Command": "click",
+      "Target": "xpath=//textarea|//div[@contenteditable='true']",
+      "Value": "",
+      "Description": "PLACEHOLDER selector."
+    },
+    {
+      "Command": "type",
+      "Target": "xpath=//textarea|//div[@contenteditable='true']",
+      "Value": "${PROMPT_TEXT}",
+      "Description": "Prompt should come from approved ERP task."
+    },
+    {
+      "Command": "sendKeys",
+      "Target": "xpath=//textarea|//div[@contenteditable='true']",
+      "Value": "${KEY_ENTER}",
+      "Description": "Submit prompt."
+    },
+    {
+      "Command": "pause",
+      "Target": "20000",
+      "Value": "",
+      "Description": "Wait for AI generation."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "social_content_generated_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof screenshot."
+    }
+  ]
+}

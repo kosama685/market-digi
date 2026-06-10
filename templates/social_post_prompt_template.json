@@ -1,0 +1,10 @@
+{
+  "task": "Generate daily social posts",
+  "posts_per_day": 2,
+  "post_mix": {
+    "post_1": "education/value",
+    "post_2": "proof/sales/engagement"
+  },
+  "fields": ["date", "platform", "time_window", "caption", "hashtags", "CTA", "image_prompt", "video_prompt", "alt_text", "approval_status"],
+  "safety": "Generate drafts only. Human approval required before publishing."
+}

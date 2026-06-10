@@ -1,0 +1,30 @@
+{
+  "Name": "13_check_comments_messages",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "comment",
+      "Target": "Use official inbox APIs where possible. This macro only opens notifications/inbox for manual review.",
+      "Value": "",
+      "Description": ""
+    },
+    {
+      "Command": "click",
+      "Target": "xpath=//*[contains(@aria-label,'Notifications') or contains(text(),'Notifications')]",
+      "Value": "",
+      "Description": "PLACEHOLDER."
+    },
+    {
+      "Command": "pause",
+      "Target": "3000",
+      "Value": "",
+      "Description": "Wait notifications."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "comments_messages_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof for manual review."
+    }
+  ]
+}

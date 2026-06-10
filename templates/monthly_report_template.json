@@ -1,0 +1,4 @@
+{
+  "report_type": "monthly",
+  "sections": ["executive_summary", "KPI_performance", "traffic", "rankings", "leads", "conversions", "engagement", "ROI", "completed_work", "next_month_plan", "risks", "approvals_needed"]
+}

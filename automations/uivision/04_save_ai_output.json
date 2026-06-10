@@ -1,0 +1,36 @@
+{
+  "Name": "04_save_ai_output",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "comment",
+      "Target": "Manual copy/save recommended unless using official API.",
+      "Value": "",
+      "Description": "Avoid brittle scraping of AI UI."
+    },
+    {
+      "Command": "click",
+      "Target": "xpath=//*[contains(text(),'Copy') or @aria-label='Copy']",
+      "Value": "",
+      "Description": "PLACEHOLDER copy button."
+    },
+    {
+      "Command": "pause",
+      "Target": "1000",
+      "Value": "",
+      "Description": "Wait clipboard."
+    },
+    {
+      "Command": "localStorageExport",
+      "Target": "ai_output_${!NOW}.txt",
+      "Value": "",
+      "Description": "Requires XModules/local storage setup where available."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "ai_output_saved_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof screenshot."
+    }
+  ]
+}

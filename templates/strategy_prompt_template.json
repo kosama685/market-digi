@@ -1,0 +1,25 @@
+{
+  "task": "Generate full marketing strategy",
+  "output_format": "valid_json",
+  "required_sections": [
+    "executive_summary",
+    "market_analysis",
+    "competitor_analysis",
+    "SWOT",
+    "ICP",
+    "positioning",
+    "SEO_AEO_GEO",
+    "social_media",
+    "paid_campaigns",
+    "offline_events",
+    "90_day_plan",
+    "KPIs",
+    "risks",
+    "human_approval_required"
+  ],
+  "rules": [
+    "Do not invent current exhibition dates. Mark unknown dates as needs_research.",
+    "Respect platform rules and rate limits.",
+    "Require approval before publishing, replying, or ad spend changes."
+  ]
+}

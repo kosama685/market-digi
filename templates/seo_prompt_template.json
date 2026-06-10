@@ -1,0 +1,5 @@
+{
+  "task": "Generate SEO/AEO/GEO plan",
+  "fields": ["keyword_bank", "topic_clusters", "page_map", "metadata", "schema", "FAQ_blocks", "internal_links", "technical_tasks", "30_day_tasks", "90_day_tasks"],
+  "rules": ["Use entity-rich answers", "Create concise FAQ blocks", "Separate verified facts from assumptions"]
+}

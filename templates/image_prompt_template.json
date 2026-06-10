@@ -1,0 +1,5 @@
+{
+  "task": "Generate branded image prompt",
+  "fields": ["client_name", "platform", "campaign_theme", "audience", "visual_style", "copy_overlay", "logo_position", "size"],
+  "default_style": "clean modern commercial design, high contrast text area, culturally appropriate visuals, no misleading claims"
+}

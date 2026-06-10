@@ -1,0 +1,36 @@
+{
+  "Name": "03_generate_blog_post",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "click",
+      "Target": "xpath=//textarea|//div[@contenteditable='true']",
+      "Value": "",
+      "Description": "PLACEHOLDER selector."
+    },
+    {
+      "Command": "type",
+      "Target": "xpath=//textarea|//div[@contenteditable='true']",
+      "Value": "${BLOG_PROMPT}",
+      "Description": "Approved blog prompt."
+    },
+    {
+      "Command": "sendKeys",
+      "Target": "xpath=//textarea|//div[@contenteditable='true']",
+      "Value": "${KEY_ENTER}",
+      "Description": "Submit."
+    },
+    {
+      "Command": "pause",
+      "Target": "45000",
+      "Value": "",
+      "Description": "Long-form content wait."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "blog_generated_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof screenshot."
+    }
+  ]
+}

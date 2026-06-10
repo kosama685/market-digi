@@ -1,0 +1,24 @@
+{
+  "Name": "15_daily_report",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "open",
+      "Target": "${ERP_REPORT_URL}",
+      "Value": "",
+      "Description": "Open Streamlit reports page."
+    },
+    {
+      "Command": "pause",
+      "Target": "2000",
+      "Value": "",
+      "Description": "Wait."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "daily_report_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof."
+    }
+  ]
+}

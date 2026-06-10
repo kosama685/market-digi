@@ -1,0 +1,24 @@
+{
+  "Name": "09_open_google_business_profile",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "open",
+      "Target": "https://business.google.com/",
+      "Value": "",
+      "Description": "Open Google Business Profile."
+    },
+    {
+      "Command": "pause",
+      "Target": "3000",
+      "Value": "",
+      "Description": "Check session."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "gbp_opened_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof."
+    }
+  ]
+}

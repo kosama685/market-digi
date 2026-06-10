@@ -1,0 +1,24 @@
+{
+  "Name": "07_open_linkedin",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "open",
+      "Target": "https://www.linkedin.com/",
+      "Value": "",
+      "Description": "Open LinkedIn in logged-in profile."
+    },
+    {
+      "Command": "pause",
+      "Target": "3000",
+      "Value": "",
+      "Description": "Check session."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "linkedin_opened_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof."
+    }
+  ]
+}

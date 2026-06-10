@@ -1,0 +1,14 @@
+{
+  "campaign_name": "Client - Campaign Name",
+  "platform": "Google Search Ads / Meta / LinkedIn / TikTok / YouTube",
+  "objective": "Lead generation",
+  "geo": "Country / city",
+  "audience": "Target audience",
+  "keywords": [],
+  "ad_copy": [],
+  "creative_direction": "What the banner/video should communicate",
+  "landing_page": "URL",
+  "daily_budget": "Manual approval required",
+  "tracking": ["UTM", "pixel", "conversion event", "CRM source"],
+  "approval_status": "Needs approval"
+}

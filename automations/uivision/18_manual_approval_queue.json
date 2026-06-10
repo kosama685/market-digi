@@ -1,0 +1,24 @@
+{
+  "Name": "18_manual_approval_queue",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "open",
+      "Target": "${ERP_APPROVAL_QUEUE_URL}",
+      "Value": "",
+      "Description": "Open Streamlit approval queue."
+    },
+    {
+      "Command": "pause",
+      "Target": "2000",
+      "Value": "",
+      "Description": "Wait."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "approval_queue_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof."
+    }
+  ]
+}

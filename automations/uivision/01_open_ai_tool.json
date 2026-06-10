@@ -1,0 +1,30 @@
+{
+  "Name": "01_open_ai_tool",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "open",
+      "Target": "${AI_TOOL_URL}",
+      "Value": "",
+      "Description": "Open the selected AI tool. Use ChatGPT/Claude/Gemini/Grok URL."
+    },
+    {
+      "Command": "pause",
+      "Target": "3000",
+      "Value": "",
+      "Description": "Wait for logged-in session."
+    },
+    {
+      "Command": "store",
+      "Target": "true",
+      "Value": "LOGIN_CHECK_REQUIRED",
+      "Description": "Do not store passwords. Use browser profile/password manager."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "ai_tool_opened_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof screenshot."
+    }
+  ]
+}

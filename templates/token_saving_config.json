@@ -1,0 +1,10 @@
+{
+  "rules": [
+    "Store client profile once and pass client_id in workflows.",
+    "Cache monthly strategy output and regenerate only changed sections.",
+    "Use template fallback when API key is not available.",
+    "Batch generate social posts by client and week.",
+    "Summarize old strategy before asking AI for updates."
+  ],
+  "recommended_cache_files": ["reports.json", "content_calendar.json", "clients.json"]
+}

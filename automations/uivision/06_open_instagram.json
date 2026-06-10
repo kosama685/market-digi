@@ -1,0 +1,24 @@
+{
+  "Name": "06_open_instagram",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "open",
+      "Target": "https://www.instagram.com/",
+      "Value": "",
+      "Description": "Open Instagram in logged-in profile."
+    },
+    {
+      "Command": "pause",
+      "Target": "3000",
+      "Value": "",
+      "Description": "Check session."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "instagram_opened_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof."
+    }
+  ]
+}

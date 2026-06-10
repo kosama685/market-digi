@@ -1,0 +1,24 @@
+{
+  "Name": "08_open_x_twitter",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "open",
+      "Target": "https://x.com/",
+      "Value": "",
+      "Description": "Open X in logged-in profile."
+    },
+    {
+      "Command": "pause",
+      "Target": "3000",
+      "Value": "",
+      "Description": "Check session."
+    },
+    {
+      "Command": "captureScreenshot",
+      "Target": "x_opened_${!NOW}.png",
+      "Value": "",
+      "Description": "Proof."
+    }
+  ]
+}

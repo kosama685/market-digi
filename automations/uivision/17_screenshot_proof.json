@@ -1,0 +1,12 @@
+{
+  "Name": "17_screenshot_proof",
+  "CreationDate": "2026-06-10",
+  "Commands": [
+    {
+      "Command": "captureScreenshot",
+      "Target": "proof_${CLIENT_ID}_${TASK_ID}_${!NOW}.png",
+      "Value": "",
+      "Description": "Generic proof screenshot."
+    }
+  ]
+}
